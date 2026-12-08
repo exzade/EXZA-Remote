@@ -1,0 +1,12 @@
+{
+  "name": "exza-device-health",
+  "displayName": "EXZA Device Health",
+  "version": "1.0.0",
+  "description": "Read-only CPU, memory, disk, battery and connection diagnostics for the computer explicitly linked to your EXZA Remote account. Requires OAuth and local owner approval. No terminal, file, browser or desktop automation.",
+  "author": {
+    "name": "EXZA Remote",
+    "email": "info@exza.de",
+    "url": "https://remote.exza.de"
+  },
+  "homepage": "https://remote.exza.de/device-health/"
+}

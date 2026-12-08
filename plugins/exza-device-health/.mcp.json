@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "exza-device-health": {
+      "type": "http",
+      "url": "https://remote.exza.de/mcp?profile=device-health"
+    }
+  }
+}
