@@ -1,4 +1,4 @@
-# EXZA Remote — Read-only Claude Directory Edition (v1.9.1)
+# EXZA Remote — Read-only Claude Directory Edition (v1.9.2)
 
 This repository contains the original **EXZA Remote** Claude plugin package structure, adapted for a narrowly scoped public-directory candidate. The original full EXZA Remote service remains intact for existing ChatGPT and private MCP users.
 
