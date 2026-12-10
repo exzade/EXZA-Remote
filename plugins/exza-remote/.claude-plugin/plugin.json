@@ -1,8 +1,8 @@
 {
   "name": "exza-remote",
   "displayName": "EXZA Remote",
-  "version": "1.9.2",
-  "description": "Read-only computer diagnostics: check the connection, CPU, memory, disk space and battery on your explicitly authorized Mac, Windows or Linux computer. This Claude Directory edition cannot control the desktop, execute commands, navigate websites or access arbitrary files.",
+  "version": "1.9.3",
+  "description": "Owner-approved, read-only Mac, Windows and Linux system diagnostics: connection, CPU, RAM, disk, battery, system services, local listening TCP ports and display geometry. No shell, browser, file or desktop automation.",
   "author": {
     "name": "EXZA Remote",
     "email": "info@exza.de",
@@ -16,11 +16,14 @@
   "keywords": [
     "MCP",
     "read-only diagnostics",
-    "system status",
+    "connection status",
     "CPU",
-    "memory",
+    "RAM",
     "disk",
     "battery",
+    "system services",
+    "TCP listeners",
+    "display information",
     "macOS",
     "Windows",
     "Linux"
