@@ -1,16 +1,18 @@
 ---
 name: safe-workflow
-description: Safely use EXZA Remote MCP tools for approved files, GUI, browser and terminal work while respecting user and OS permissions.
+description: Safely check an authorized computer's connection, CPU, memory, disk and battery through EXZA Remote's four read-only MCP tools.
 ---
-# EXZA Remote — safe workflow
+# EXZA Remote — read-only diagnostics
 
-Use the least-privileged tool needed for the user's request. The connected EXZA account, selected device, local terminal approval and host approval are independent controls.
+This Claude Directory edition is deliberately limited to four read-only diagnostics tools. It MUST NOT request or call other EXZA tools or instruct the user to bypass the published profile.
 
-- Status: exza_status. Read OS/system status with exza_system_health, exza_desktop_active_window, exza_desktop_windows or other available read tools.
-- Managed files: exza_home_list, exza_home_read_text, exza_home_write_text, exza_home_edit_block and hash verification. Avoid unnecessary shell commands, hidden folders and overwrites.
-- Browser: exza_browser_open or exza_desktop_browser_choose with a normal HTTPS URL. Opening a page does not authorize uploading data or submitting web forms.
-- GUI: use the display and window tools to identify the correct target before typing, clicking, dragging or using shortcut sequences. OS integrity restrictions on admin windows remain in force.
-- Terminal: exza_run_command is high risk. Use it only for a concrete approved request and don't try to bypass purpose-built permissions.
-- Email and destructive operations: never send, trash, overwrite or trigger a payment without specific user intent and applicable approval.
+- `exza_status`: determine whether the selected, owner-paired device is online.
+- `exza_system_health`: report CPU information, available memory, uptime and supported load metrics.
+- `exza_disk_health`: report total, used and available storage without modifying files.
+- `exza_battery_status`: report battery charge and charging status where supported.
 
-Separate a tool call reporting success from independent visual verification. Report timeouts and partial work accurately. 84 tools are registered at the live server, but the available set depends on each account, host and local operating system.
+Only access the computer that the user owns or has explicit permission to access. The EXZA account, OAuth, device pairing and local Y/N approval remain mandatory.
+
+Do not attempt terminal commands, shell, Python execution, file browsing, file modification, mouse/keyboard control, browser automation, email actions or purchases. These capabilities are NOT provided by this edition.
+
+Explain unsupported requests clearly, and never pretend a tool call succeeded. Safeguards are enforced on the server, not merely by this skill text.
