@@ -1,7 +1,7 @@
 {
   "name": "exza-remote",
   "displayName": "EXZA Remote",
-  "version": "1.9.1",
+  "version": "1.9.2",
   "description": "Read-only computer diagnostics: check the connection, CPU, memory, disk space and battery on your explicitly authorized Mac, Windows or Linux computer. This Claude Directory edition cannot control the desktop, execute commands, navigate websites or access arbitrary files.",
   "author": {
     "name": "EXZA Remote",
