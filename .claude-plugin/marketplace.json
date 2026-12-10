@@ -1,6 +1,6 @@
 {
   "name": "exza-remote-marketplace",
-  "description": "Official EXZA Remote plugin marketplace for connecting Claude Code to owner-authorized macOS, Windows and Linux computers.",
+  "description": "EXZA Remote for Claude Code: permission-bound, read-only system diagnostics on the owner's authorized computer.",
   "owner": {
     "name": "EXZA Remote",
     "email": "info@exza.de"
@@ -9,7 +9,7 @@
     {
       "name": "exza-remote",
       "source": "./plugins/exza-remote",
-      "description": "Control your own Mac, Windows or Linux PC with EXZA Remote: remote MCP tools, files, apps, browser and terminal through OAuth and physical terminal approval."
+      "description": "Read-only connection, CPU, RAM, disk and battery checks on an authorized Mac, Windows or Linux computer. No shell, browser, file or desktop automation."
     }
   ]
 }
