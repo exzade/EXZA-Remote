@@ -9,7 +9,7 @@
     {
       "name": "exza-remote",
       "source": "./plugins/exza-remote",
-      "description": "Read-only connection, CPU, RAM, disk and battery checks on an authorized Mac, Windows or Linux computer. No shell, browser, file or desktop automation."
+      "description": "Seven strictly read-only Mac, Windows and Linux diagnostics tools: connection, CPU, RAM, disk, battery, system services, listening TCP ports and display geometry. No commands, file access or desktop automation."
     }
   ]
 }
