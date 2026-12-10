@@ -1,27 +1,29 @@
 {
   "name": "exza-remote",
-  "displayName": "EXZA Remote – Computer Control",
-  "version": "1.9.0-rc50",
-  "description": "Connect Claude and Claude Code to an owner-authorized Mac, Windows or Linux computer through EXZA Remote's OAuth-protected MCP server with 84 tools.",
+  "displayName": "EXZA Remote",
+  "version": "1.9.1",
+  "description": "Read-only computer diagnostics: check the connection, CPU, memory, disk space and battery on your explicitly authorized Mac, Windows or Linux computer. This Claude Directory edition cannot control the desktop, execute commands, navigate websites or access arbitrary files.",
   "author": {
     "name": "EXZA Remote",
     "email": "info@exza.de",
     "url": "https://remote.exza.de"
   },
   "homepage": "https://remote.exza.de",
-  "documentationUrl": "https://remote.exza.de/hilfe",
+  "documentationUrl": "https://github.com/exzade/EXZA-Remote/blob/exza-remote-claude-readonly-20261210/plugins/exza-remote/README.md",
   "supportUrl": "https://remote.exza.de/support.html",
   "privacyPolicyUrl": "https://remote.exza.de/legal/datenschutz.html",
   "termsOfServiceUrl": "https://remote.exza.de/legal/nutzungsbedingungen.html",
   "keywords": [
-    "remote computer control",
     "MCP",
+    "read-only diagnostics",
+    "system status",
+    "CPU",
+    "memory",
+    "disk",
+    "battery",
     "macOS",
     "Windows",
-    "Linux",
-    "desktop",
-    "files",
-    "terminal"
+    "Linux"
   ],
   "defaultEnabled": true,
   "icon": "./icon.png",
