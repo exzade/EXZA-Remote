@@ -2,7 +2,7 @@
   "mcpServers": {
     "exza-remote": {
       "type": "http",
-      "url": "https://remote.exza.de/mcp?profile=device-health"
+      "url": "https://remote.exza.de/mcp-device-health"
     }
   }
 }
