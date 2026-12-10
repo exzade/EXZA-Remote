@@ -26,6 +26,5 @@
     "Linux"
   ],
   "defaultEnabled": true,
-  "icon": "./icon.png",
   "repository": "https://github.com/exzade/EXZA-Remote"
 }
