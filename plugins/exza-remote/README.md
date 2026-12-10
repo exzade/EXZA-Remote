@@ -28,12 +28,15 @@ The URL contains the existing scoped server profile; it does not expose the orig
 
 ### Claude Code local setup
 
+Use **only this verified read-only branch**, not the repository's `main` branch. The main branch still contains the original unrestricted plugin.
+
+For a local test, clone or download the branch `exza-remote-claude-readonly-20261210` and start Claude Code with the plugin directory:
+
 ```bash
-claude plugin marketplace add exzade/EXZA-Remote
-claude plugin install exza-remote@exza-remote-marketplace
+claude --plugin-dir /path/to/EXZA-Remote/plugins/exza-remote
 ```
 
-**Important:** Those commands normally use the repository's default branch, which may contain the older unrestricted plugin. For this read-only submission, install specifically from the `exza-remote-claude-readonly-20261210` branch or submit this branch's directory/ZIP in the Anthropic publisher flow. Do not represent a default-branch installation as this restricted edition.
+For Anthropic's public directory, submit the GitHub folder in this branch and verify the four-tool MCP discovery and full OAuth connection before publication.
 
 ### Claude.ai custom connector
 
